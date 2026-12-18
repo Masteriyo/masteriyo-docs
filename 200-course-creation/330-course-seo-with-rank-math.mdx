@@ -1,0 +1,116 @@
+---
+title: Course SEO with Rank Math
+excerpt: Set up the free Rank Math SEO plugin for Masteriyo courses, including search titles, descriptions, focus keywords, and course schema.
+---
+
+This guide shows how to set up SEO for your Masteriyo courses with [Rank Math](https://wordpress.org/plugins/seo-by-rank-math/). The free versions of both plugins are enough. Before you start, install Rank Math and complete its setup wizard.
+
+<Callout>
+  Course schema helps search engines understand that a page is a course. It does not guarantee a special course
+  result in Google. Google retired its **Course info** result in 2025, and its **Course list** result needs list
+  markup that this setup does not add.
+</Callout>
+
+---
+
+## One-time setup
+
+### Set Course as the default schema
+
+Go to **Rank Math SEO → Titles & Meta** and open the **Courses** tab.
+
+![Rank Math Titles and Meta page with the Courses tab open](https://img.masteriyo.com/w:auto/h:auto/q:auto/id:4f5da2678b1adc6b8c00daa29fa34b1b/directUpload/Titles_And_Meta_Courses.png)
+
+Set **Schema Type** to **Course**.
+
+![Schema Type set to Course](https://img.masteriyo.com/w:auto/h:auto/q:auto/id:1bb7550f7672ba521e63fff26369f147/directUpload/Default_Course_Schema.png)
+
+Click **Save Changes**.
+
+![Save Changes button](https://img.masteriyo.com/w:auto/h:auto/q:auto/id:534948292f5bc0596142f1976d47b5f0/directUpload/Save_Changes.png)
+
+### Check the sitemap
+
+Go to **Rank Math SEO → Sitemap Settings → Courses** and make sure **Include in Sitemap** is on.
+
+![Include in Sitemap switched on for courses](https://img.masteriyo.com/w:auto/h:auto/q:auto/id:e9cc492b1f5a4bb0b9d15850aacf3934/directUpload/Sitemap_Courses.png)
+
+### Set the course list title and description
+
+Go to **Rank Math SEO → Titles & Meta → Courses**, fill in **Course Archive Title** and **Course Archive Description**, then click **Save Changes**.
+
+![Course Archive Title and Course Archive Description fields](https://img.masteriyo.com/w:auto/h:auto/q:auto/id:cca1a605badfb8eaf59f3211e35880ac/directUpload/Course_Archive.png)
+
+<Callout>
+  If a page is selected as your Courses page under **Masteriyo → Settings → General → Pages**, set the title and
+  description on that page instead, using **Edit Snippet** in the Rank Math panel.
+</Callout>
+
+---
+
+## For every course
+
+Create and publish the course in Masteriyo first. Then follow these steps.
+
+### Step 1: Open the course in the WordPress editor
+
+Visit the address below, using your own domain. Bookmark it, as you will need it for every course.
+
+```
+yourdomain.com/wp-admin/edit.php?post_type=mto-course
+```
+
+Hover over your course and click **Edit**.
+
+![WordPress course list with the Edit link](https://img.masteriyo.com/w:auto/h:auto/q:auto/id:f149fed04f26c301a68f8bd3796da772/directUpload/Courses_List.png)
+
+Click the **Rank Math** score button at the top right to open its panel.
+
+![Rank Math button in the WordPress editor](https://img.masteriyo.com/w:auto/h:auto/q:auto/id:1a5b20a4b490f39bc440ab1544a338da/directUpload/Open_Rank_Math_Panel.png)
+
+### Step 2: Add a focus keyword
+
+Type the phrase you want the course to be found with in **Focus Keyword** and press **Enter**.
+
+![Focus Keyword box](https://img.masteriyo.com/w:auto/h:auto/q:auto/id:da3559e50156d1c3b5c70912da1bd2bb/directUpload/Focus_Keyword.png)
+
+### Step 3: Write the search title and description
+
+Click **Edit Snippet**, fill in **Title** and **Description**, then close the window.
+
+![Rank Math snippet editor](https://img.masteriyo.com/w:auto/h:auto/q:auto/id:750b66b288a825ec4264223757d79c1d/directUpload/Edit_Snippet.png)
+
+### Step 4: Fill in the course schema
+
+Open the **Schema** tab and click the pencil icon next to **Course**. If **Course** is not listed, add it with **Schema Generator**.
+
+![Schema tab with Course schema and its edit icon](https://img.masteriyo.com/w:auto/h:auto/q:auto/id:3ace7d33bf9268967c544eccdc262317/directUpload/Schema_Tab.png)
+
+Under **Course Provider**, keep **Organization** and enter your school or brand name and website address.
+
+![Course Provider name and URL fields](https://img.masteriyo.com/w:auto/h:auto/q:auto/id:e0279acf6410bdc54833a542263d3d39/directUpload/Schema_Course_Provider.png)
+
+The **Offers** fields (category, price, and currency) are optional. Click **Save for this Post**.
+
+![Offers fields and the Save for this Post button](https://img.masteriyo.com/w:auto/h:auto/q:auto/id:2634f6da576852e1c42a0d27dc70c561/directUpload/Schema_Offers.png)
+
+### Step 5: Save the course
+
+Click **Save** (or **Update**) at the top right.
+
+![Save button in the WordPress editor](https://img.masteriyo.com/w:auto/h:auto/q:auto/id:203690694f00135785cf32b5e188cf2e/directUpload/Save_Course.png)
+
+<Callout>
+  Do not skip this step. A course created in Masteriyo has no course schema on its page until it has been saved in
+  the WordPress editor, even if the course list already shows **Schema: course**.
+</Callout>
+
+Editing the course in Masteriyo later keeps your Rank Math title, description, and schema.
+
+### Step 6: Check the result
+
+Open the course page while logged in. In the admin bar, go to **Rank Math SEO → External Tools → Google Rich Results**.
+
+![Google Rich Results link in the Rank Math admin bar menu](https://img.masteriyo.com/w:auto/h:auto/q:auto/id:07445ace305e68b933c3507bbc0605c2/directUpload/Google_Rich_Results.png)
+
+Google's test should show a valid **Course list item**. This means Google can read your course details.
